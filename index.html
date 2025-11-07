@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Paul Amirkhan | Home</title>
+  <meta name="description" content="Paul Amirkhan — Junior Network Support, Sydney.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    /* Palette (your Coolors set) */
+    :root{
+      --blue:#005FA3;     /* lapis lazuli */
+      --navy:#0A1C2E;     /* oxford blue */
+      --gray:#6E7A87;     /* slate gray */
+      --white:#FFFFFF;
+      --onyx:#353A3E;
+    }
+
+    body{ background:var(--blue); color:#fff; font-family:Arial, Helvetica, sans-serif; -webkit-font-smoothing:antialiased; }
+    h1,h2,h3,h4,h5,h6{ color:#fff; margin:0 0 .5rem; }
+
+    /* Navbar */
+    .navbar{ background:var(--white)!important; border-bottom:1px solid #e6eef3; }
+    .navbar-brand,.nav-link{ color:var(--navy)!important; font-weight:600; }
+    .nav-link.active{ font-weight:800; }
+    .navbar-toggler{ border-color:#dbe3ea; }
+
+    /* Cards */
+    .card{
+      background:var(--white); color:#000; border-radius:.9rem;
+      border:1px solid #d9d9d9; box-shadow:0 4px 14px rgba(0,0,0,.10);
+    }
+
+    /* Footer */
+    footer{ background:var(--white); color:var(--navy); border-top:1px solid #e6eef3; }
+    footer a{ color:var(--navy); text-decoration:none; }
+    footer a:hover{ text-decoration:underline; }
+
+    /* Hero contact pill */
+    .hero-pill{
+      background:rgba(255,255,255,.18);
+      border:1px solid rgba(255,255,255,.35);
+      border-radius:1rem; padding:1.25rem;
+    }
+    .hero-pill a{ color:#fff; text-decoration:underline; }
+
+    /* Moving welcome text (CSS marquee) */
+    .marquee-wrap{
+      overflow:hidden; background:rgba(255,255,255,.12);
+      border-top:1px solid rgba(255,255,255,.28);
+      border-bottom:1px solid rgba(255,255,255,.28);
+    }
+    .marquee{
+      white-space:nowrap; display:inline-block; padding:.55rem 0;
+      animation: slide-left 12s linear infinite;
+      font-weight:700; letter-spacing:.3px;
+    }
+    @keyframes slide-left{ from{ transform:translateX(100%);} to{ transform:translateX(-100%);} }
+
+    @media (max-width:576px){
+      h1{ font-size:1.9rem; }
+      .btn{ width:100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Paul Amirkhan</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOVING TEXT -->
+  <div class="marquee-wrap">
+    <div class="container">
+      <div class="marquee">
+        Welcome to Paul’s site — Junior Network Support • VLANs • DHCP/DNS • Packet Tracer • Wireshark • Sydney, Australia
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <header class="container py-5">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-7">
+        <h1 class="fw-bold mb-2">Junior Network Support — Sydney</h1>
+        <p class="mb-3">
+          I’m studying IT at Western Sydney University and building real experience in networking.
+          I like working with switches, VLAN setups, DHCP/DNS, and using Packet Tracer and Wireshark to see what’s actually going on in the network.
+          I care about doing things properly, documenting my steps clearly, and getting a little better every day.
+          I’m looking for a team where I can learn, help out, and keep growing.
+        </p>
+        <div class="d-flex flex-wrap gap-2">
+          <a class="btn btn-light" href="resume.html">View Resume</a>
+          <a class="btn btn-outline-light" href="projects.html">See Projects/Labs</a>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="hero-pill">
+          <strong>Contact</strong><br />
+          Phone: <a href="tel:+61450225925">0450 225 925</a><br />
+          Email: <a href="mailto:paul.amirkhan5001@hotmail.com">paul.amirkhan5001@hotmail.com</a><br />
+          LinkedIn:
+          <a target="_blank" rel="noopener" href="https://au.linkedin.com/in/paul-amirkhan-8b920129b">
+            linkedin.com/in/paul-amirkhan-8b920129b
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="container pb-5">
+    <!-- Core Skills -->
+    <section class="mb-4">
+      <h2 class="h4 mb-3">Core Skills</h2>
+      <div class="row g-4">
+        <div class="col-md-3">
+          <div class="card p-3 h-100">
+            <h5>Networking</h5>
+            <p class="mb-0">Setting up VLAN environments, trunk links, addressing, DHCP/DNS, and basic router/switch workflows.</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card p-3 h-100">
+            <h5>Tools</h5>
+            <p class="mb-0">Packet Tracer for design and Wireshark for packet inspection. Comfortable with basic Linux for troubleshooting.</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card p-3 h-100">
+            <h5>Web</h5>
+            <p class="mb-0">HTML, CSS, and Bootstrap to build simple, clean, responsive layouts when needed.</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card p-3 h-100">
+            <h5>Mindset</h5>
+            <p class="mb-0">Learn the right way, write things down clearly, be patient when troubleshooting, keep improving.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Networking Labs -->
+    <section class="mt-5">
+      <h2 class="h4 mb-3">Networking Labs</h2>
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="card p-3 h-100">
+            <h5 class="mb-2">Campus Network Topology (Packet Tracer)</h5>
+            <ul class="mb-0">
+              <li>Built a small campus network with VLAN10/20/30 and trunk links between switches.</li>
+              <li>Enabled inter-VLAN communication using SVI routing.</li>
+              <li>Used DHCP for client addressing and confirmed connectivity with show commands and ping tests.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="card p-3 h-100">
+            <h5 class="mb-2">Wireshark Traffic Analysis</h5>
+            <ul class="mb-0">
+              <li>Captured ARP exchanges, DHCP requests, and TCP handshakes.</li>
+              <li>Used filters to isolate specific conversations and understand the packet flow.</li>
+              <li>Wrote up the findings clearly, step by step, with screenshots where useful.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="py-3">
+    <div class="container small d-flex justify-content-between flex-wrap gap-2">
+      <span>© 2025 Paul Amirkhan</span>
+      <a href="mailto:paul.amirkhan5001@hotmail.com">paul.amirkhan5001@hotmail.com</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact - Paul Amirkhan</title>
+
+  <style>
+    :root{
+      --blue:#005FA3;
+      --navy:#0A1C2E;
+      --white:#FFFFFF;
+      --black:#000000;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Arial, Helvetica, sans-serif;
+      background:var(--blue);
+      color:#fff;
+    }
+
+    /* NAVBAR */
+    .navbar{
+      background:var(--white);
+      border-bottom:1px solid #e6eef3;
+      position:sticky; top:0; z-index:10;
+    }
+    .navwrap{
+      max-width:1100px;
+      margin:auto;
+      padding:14px 16px;
+      display:flex;
+      align-items:center;
+      gap:24px;
+    }
+    .brand{font-weight:800;color:var(--navy);text-decoration:none}
+    .nav{margin-left:auto;display:flex;gap:18px}
+    .nav a{
+      color:var(--navy);
+      text-decoration:none;
+      font-weight:700;
+    }
+    .nav a.active{
+      font-weight:900;
+      text-decoration:underline;
+    }
+
+    /* HEADER */
+    header{
+      max-width:1100px;
+      margin:40px auto 8px;
+      padding:0 16px;
+      text-align:center;
+    }
+    header h1{margin:0 0 8px}
+    header p{margin:0 0 20px;color:#eef6ff;}
+
+    /* MOVING TEXT */
+    .ticker{
+      background:rgba(255,255,255,.18);
+      backdrop-filter: blur(2px);
+      border:1px solid rgba(255,255,255,.25);
+      color:#fff;
+      border-radius:12px;
+      max-width:1100px;
+      margin:0 auto 28px;
+      padding:8px 12px;
+      overflow:hidden;
+      white-space:nowrap;
+    }
+    .ticker span{
+      display:inline-block;
+      animation: slide 18s linear infinite; /* MEDIUM SPEED */
+    }
+    @keyframes slide{
+      0%{ transform:translateX(100%); }
+      100%{ transform:translateX(-100%); }
+    }
+
+    /* CONTENT */
+    .container{
+      max-width:1100px;
+      margin:0 auto 60px;
+      padding:0 16px;
+    }
+    .grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:24px;
+    }
+    @media(max-width:800px){
+      .grid{grid-template-columns:1fr;}
+    }
+
+    /* CARDS */
+    .card{
+      background:var(--white);
+      color:var(--black);
+      border-radius:12px;
+      border:1px solid #d9e2ea;
+      box-shadow:0 6px 18px rgba(0,0,0,.12);
+      padding:20px;
+    }
+    .card h2{margin:6px 0 12px;color:var(--navy)}
+
+    .item{
+      padding:10px 0;
+      border-bottom:1px solid #ecf1f6;
+    }
+    .item:last-child{border-bottom:none}
+
+    .item a{
+      color:var(--navy);
+      text-decoration:none;
+    }
+    .item a:hover{text-decoration:underline}
+
+    label{display:block;font-weight:700;margin:12px 0 6px;color:var(--navy)}
+    input, textarea{
+      width:100%;
+      padding:12px;
+      border-radius:10px;
+      border:1px solid #cfd8e3;
+      font-size:16px;
+      background:#fff;
+      outline:none;
+    }
+    textarea{min-height:140px;resize:vertical;}
+
+    .btnrow{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+    .btn{
+      background:var(--navy);
+      color:#fff;
+      border:none;
+      border-radius:999px;
+      padding:10px 18px;
+      font-weight:800;
+      cursor:pointer;
+    }
+    .btn.light{
+      background:#eef2f6;
+      color:#233142;
+      border:1px solid #d6dde6;
+    }
+
+    .hint{font-size:12px;color:#6a7480;margin-top:6px}
+
+    /* FOOTER */
+    footer{
+      background:var(--white);
+      color:var(--navy);
+      border-top:1px solid #e6eef3;
+    }
+    .footwrap{
+      max-width:1100px;
+      margin:auto;
+      padding:12px 16px;
+      display:flex;
+      justify-content:space-between;
+      gap:10px;
+      flex-wrap:wrap;
+      font-size:14px;
+    }
+    footer a{color:var(--navy);text-decoration:none}
+    footer a:hover{text-decoration:underline}
+  </style>
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <div class="navbar">
+    <div class="navwrap">
+      <a class="brand" href="index.html">Paul Amirkhan</a>
+      <div class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="resume.html">Resume</a>
+        <a href="projects.html">Projects</a>
+        <a class="active" href="contact.html">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Contact</h1>
+    <p>Feel free to get in touch. I’m pretty easy to talk to and I reply quick.</p>
+  </header>
+
+  <!-- MOVING TEXT (CONFIDENT + PLAYFUL + NATURAL) -->
+  <div class="ticker">
+    <span>Let’s connect, I’m easy to talk to :) If you’ve got a question or opportunity just hit me up, I’ll reply quicker than your router can reboot :)</span>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+    <div class="grid">
+
+      <!-- CONTACT INFO -->
+      <section class="card">
+        <h2>Direct Details</h2>
+        <div class="item"><strong>Location:</strong> Sydney, Australia</div>
+        <div class="item"><strong>Phone:</strong> <a href="tel:+61450225925">0450 225 925</a></div>
+        <div class="item"><strong>Email:</strong> <a href="mailto:paul.amirkhan5001@hotmail.com">paul.amirkhan5001@hotmail.com</a></div>
+        <div class="item"><strong>LinkedIn:</strong> <a href="https://au.linkedin.com/in/paul-amirkhan-8b920129b" target="_blank">linkedin.com/in/paul-amirkhan-8b920129b</a></div>
+      </section>
+
+      <!-- FORM -->
+      <section class="card">
+        <h2>Send a Message</h2>
+        <form action="mailto:paul.amirkhan5001@hotmail.com" method="post" enctype="text/plain">
+          <label>Name</label>
+          <input type="text" name="Name" required>
+
+          <label>Email</label>
+          <input type="email" name="Email" required>
+
+          <label>Message</label>
+          <textarea name="Message" required></textarea>
+
+          <div class="btnrow">
+            <button class="btn" type="submit">Send</button>
+            <a href="mailto:paul.amirkhan5001@hotmail.com?subject=Hello%20Paul" class="btn light" target="_blank">Open Email App</a>
+          </div>
+          <div class="hint">If the send button doesn’t work on school computers, click “Open Email App”.</div>
+        </form>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footwrap">
+      <span>© 2025 Paul Amirkhan</span>
+      <a href="mailto:paul.amirkhan5001@hotmail.com">paul.amirkhan5001@hotmail.com</a>
+    </div>
+  </footer>
+
+</body>
+</html>

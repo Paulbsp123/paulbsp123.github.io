@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Paul Amirkhan | Resume</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    :root{
+      --blue:#005FA3;
+      --navy:#0A1C2E;
+      --white:#FFFFFF;
+      --black:#000000;
+    }
+
+    body{ background:var(--blue); color:#fff; font-family:Arial, Helvetica, sans-serif; }
+    h1,h2,h3,h4,h5,h6{ color:#fff; }
+
+    /* Navbar */
+    .navbar{ background:var(--white)!important; border-bottom:1px solid #e6eef3; }
+    .navbar-brand,.nav-link{ color:var(--navy)!important; font-weight:600; }
+    .nav-link.active{ font-weight:800; }
+
+    /* Cards */
+    .card{
+      background:var(--white);
+      color:var(--black);
+      border-radius:.9rem;
+      border:1px solid #d9d9d9;
+      box-shadow:0 4px 14px rgba(0,0,0,.10);
+    }
+
+    /* Pills / tags */
+    .tag{ display:inline-block; padding:.25rem .55rem; border-radius:999px; background:#eef2f6; color:#233142; font-size:.82rem; margin:.15rem .25rem .15rem 0; }
+
+    /* Moving text */
+    .marquee-wrap{
+      overflow:hidden;
+      background:rgba(255,255,255,.12);
+      border-top:1px solid rgba(255,255,255,.28);
+      border-bottom:1px solid rgba(255,255,255,.28);
+    }
+    .marquee{
+      white-space:nowrap;
+      display:inline-block;
+      padding:.55rem 0;
+      animation: slide-left 12s linear infinite;
+      font-weight:700;
+      letter-spacing:.3px;
+    }
+    @keyframes slide-left{
+      from{ transform:translateX(100%); }
+      to{ transform:translateX(-100%); }
+    }
+
+    /* Image strip (dark hardware visuals) */
+    .image-card{
+      background:#0e0f10;
+      border:1px solid #2b3038;
+      border-radius:.9rem;
+      padding:1.25rem;
+      display:flex; align-items:center; justify-content:center;
+      height:100%;
+    }
+    .image-card svg{
+      width:100%;
+      max-width:420px;
+      height:auto;
+      fill:#000;
+      stroke:#e6e6e6;
+      stroke-linejoin:round;
+    }
+
+    /* Footer */
+    footer{ background:var(--white); color:var(--navy); border-top:1px solid #e6eef3; }
+    footer a{ color:var(--navy); text-decoration:none; }
+    footer a:hover{ text-decoration:underline; }
+
+    @media (max-width:576px){
+      .btn{ width:100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Paul Amirkhan</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="resume.html">Resume</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOVING TEXT -->
+  <div class="marquee-wrap">
+    <div class="container">
+      <div class="marquee">this is my resume, take a good look at it!</div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="container py-5">
+    <div class="d-flex flex-wrap align-items-center gap-3">
+      <h1 class="fw-bold m-0">Resume</h1>
+      <span class="opacity-75">
+        Sydney, Australia ·
+        <a class="link-light" href="mailto:paul.amirkhan5001@hotmail.com">paul.amirkhan5001@hotmail.com</a>
+      </span>
+    </div>
+    <div class="mt-3 d-flex flex-wrap gap-2">
+      <!-- Optional: put resume.pdf next to this file to enable these -->
+      <a class="btn btn-light" href="resume.pdf.pdf" download>Download Resume (PDF)</a>
+      <a class="btn btn-outline-light" href="resume.pdf.pdf" target="_blank" rel="noopener">Open in New Tab</a>
+    </div>
+  </header>
+
+  
+  <main class="container pb-5">
+    <div class="row g-4">
+      <!-- Contact / Skills (Left) -->
+      <div class="col-lg-4">
+        <div class="card p-3 mb-4">
+          <h2 class="h5">Contact</h2>
+          <div class="mb-1">Phone: <a href="tel:+61450225925">0450 225 925</a></div>
+          <div class="mb-1">Email: <a href="mailto:paul.amirkhan5001@hotmail.com">paul.amirkhan5001@hotmail.com</a></div>
+          <div>LinkedIn: <a target="_blank" rel="noopener" href="https://au.linkedin.com/in/paul-amirkhan-8b920129b">/in/paul-amirkhan-8b920129b</a></div>
+        </div>
+
+        <div class="card p-3">
+          <h2 class="h5">Technical Skills</h2>
+          <div class="mb-2"><span class="tag">VLANs</span><span class="tag">Trunking</span><span class="tag">SVI</span><span class="tag">DHCP</span><span class="tag">DNS</span></div>
+          <div class="mb-2"><span class="tag">Cisco Packet Tracer</span><span class="tag">Wireshark</span><span class="tag">Linux basics</span></div>
+          <div class="mb-0"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Bootstrap</span><span class="tag">Documentation</span></div>
+        </div>
+      </div>
+
+      <!-- Summary / Education / Experience / Projects (Right) -->
+      <div class="col-lg-8">
+        <div class="card p-3 mb-4">
+          <h2 class="h5">Summary</h2>
+          <p class="mb-0">
+            I’m studying IT at Western Sydney University and building real experience in networking. I like working with switches,
+            VLAN design, DHCP/DNS, and using Packet Tracer and Wireshark to see what’s actually happening on the network.
+            I focus on doing things properly, documenting clearly, and improving a little every day. I’m aiming for a junior
+            network support role where I can contribute and keep learning from people who know more than me.
+          </p>
+        </div>
+
+        <div class="card p-3 mb-4">
+          <h2 class="h5">Education</h2>
+          <p class="mb-2"><strong>Western Sydney University</strong> — ICT (Networking) <em>2024–Present</em></p>
+          <p class="mb-0"><strong>TAFE NSW</strong> — Certificate III in Information Technology <em>2023</em></p>
+        </div>
+
+        <div class="card p-3 mb-4">
+          <h2 class="h5">Experience</h2>
+
+          <p class="mb-1"><strong>IT & Networks Intern — TechSolutions AU (MSP)</strong>, Parramatta NSW · 2024</p>
+          <ul class="mb-3">
+            <li>Helped with small office setups: routers, switches, and access points.</li>
+            <li>Resolved basic connectivity and printer issues under supervision.</li>
+            <li>Kept notes, addressing tables, and site documentation up to date.</li>
+          </ul>
+
+          <p class="mb-1"><strong>IT Support Volunteer</strong>, Sydney NSW · 2023–2024</p>
+          <ul class="mb-0">
+            <li>Assisted users with software installs and account access.</li>
+            <li>Performed basic troubleshooting for Wi-Fi, printers, and devices.</li>
+            <li>Supported small event / PC setup tasks when needed.</li>
+          </ul>
+        </div>
+
+        <div class="card p-3">
+          <h2 class="h5">Projects & Labs</h2>
+          <p class="mb-1"><strong>Campus Network Topology (Packet Tracer)</strong></p>
+          <p class="mb-2">Designed VLAN10/20/30 with trunk links and SVI routing. DHCP for clients. Verified using show commands and pings.</p>
+
+          <p class="mb-1"><strong>Wireshark Packet Analysis</strong></p>
+          <p class="mb-0">Captured ARP, DHCP, and TCP handshakes. Used filters to isolate conversations and documented the packet flow clearly.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- IMAGE STRIP UNDER THE RESUME (scroll to see) -->
+    <section class="mt-4">
+      <div class="row g-4">
+        <!-- Black Desktop -->
+        <div class="col-md-6 col-lg-4">
+          <div class="image-card">
+            <svg viewBox="0 0 520 320" aria-label="Desktop computer">
+              <rect x="70" y="50" width="380" height="190" rx="12"/>
+              <rect x="90" y="70" width="340" height="150" rx="8" fill="#0f1115" stroke="#cfd5dc"/>
+              <rect x="200" y="250" width="120" height="10" rx="5" fill="#444" stroke="none"/>
+              <rect x="170" y="260" width="180" height="12" rx="6" fill="#2a2a2a"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Black Laptop -->
+        <div class="col-md-6 col-lg-4">
+          <div class="image-card">
+            <svg viewBox="0 0 520 320" aria-label="Laptop">
+              <rect x="60" y="60" width="400" height="170" rx="14"/>
+              <rect x="80" y="80" width="360" height="130" rx="8" fill="#0f1115" stroke="#cfd5dc"/>
+              <rect x="40" y="240" width="440" height="35" rx="10" fill="#131416" stroke="#3a3f46"/>
+              <rect x="120" y="248" width="280" height="10" rx="5" fill="#4a4a4a" stroke="none"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Black Server -->
+        <div class="col-md-12 col-lg-4">
+          <div class="image-card">
+            <svg viewBox="0 0 520 320" aria-label="Server rack">
+              <rect x="120" y="40" width="280" height="240" rx="10"/>
+              <rect x="140" y="60" width="240" height="45" rx="6" fill="#0f1115" stroke="#cfd5dc"/>
+              <rect x="140" y="112" width="240" height="45" rx="6" fill="#0f1115" stroke="#cfd5dc"/>
+              <rect x="140" y="164" width="240" height="45" rx="6" fill="#0f1115" stroke="#cfd5dc"/>
+              <rect x="140" y="216" width="240" height="45" rx="6" fill="#0f1115" stroke="#cfd5dc"/>
+              <circle cx="155" cy="82" r="5" fill="#2ecc71" stroke="none"/>
+              <circle cx="175" cy="82" r="5" fill="#f1c40f" stroke="none"/>
+              <circle cx="195" cy="82" r="5" fill="#e74c3c" stroke="none"/>
+              <circle cx="155" cy="134" r="5" fill="#2ecc71" stroke="none"/>
+              <circle cx="175" cy="134" r="5" fill="#2ecc71" stroke="none"/>
+              <circle cx="195" cy="134" r="5" fill="#f1c40f" stroke="none"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="py-3">
+    <div class="container small d-flex justify-content-between flex-wrap">
+      <span>© 2025 Paul Amirkhan</span>
+      <a href="mailto:paul.amirkhan5001@hotmail.com">paul.amirkhan5001@hotmail.com</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
